@@ -5,8 +5,8 @@ export default function Navbar() {
     <nav className="fixed top-0 w-full z-50 flex items-center justify-between px-8 py-6 font-serif text-sm tracking-widest text-white bg-stone-950">
       <Link href="/" className="text-xl font-medium">STUDIO MARNI</Link>
       <div className="flex gap-4 sm:gap-8">
-        {["Portfolio", "Services", "Studio", "Contact"].map((item) => (
-          <Link key={item} href={`/${item.toLowerCase()}`} className="uppercase hover:opacity-60 transition">
+        {["Portfolio", "Services", "About Us", "Contact"].map((item) => (
+          <Link key={item} href={`/${item.toLowerCase().replace(' ', '-')}`} className="uppercase hover:opacity-60 transition">
             {item}
           </Link>
         ))}
