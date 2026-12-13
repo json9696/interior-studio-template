@@ -1,32 +1,26 @@
-import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import PortfolioSection from "@/components/PortfolioSection";
 import ContactForm from "@/components/ContactForm";
-import Link from "next/link";
 
 export default function Home() {
   return (
     <div className="bg-stone-950 min-h-screen selection:bg-stone-100 selection:text-stone-950">
-      <Navbar />
       <main>
         <Hero />
         <PortfolioSection />
-
-        {/* Philosophy Section */}
         <section className="py-32 px-8 bg-stone-50 text-stone-900">
           <div className="max-w-4xl mx-auto space-y-8 text-center">
-             <span className="text-xs uppercase tracking-[0.3em] text-stone-500 font-serif">Philosophy</span>
-             <h2 className="text-3xl md:text-5xl font-serif font-light leading-snug">
-               Design is the quiet language of space. It speaks of the people who inhabit it, the light that touches it, and the history it holds.
-             </h2>
-             <div className="w-12 h-px bg-stone-900 mx-auto my-12" />
-             <p className="max-w-2xl mx-auto font-sans font-light text-lg leading-relaxed text-stone-600">
-               At Studio Marni, we believe in the power of restraint. Our approach is defined by an unwavering commitment to authenticity, a reverence for natural materials, and a pursuit of timeless harmony.
-             </p>
+            <span className="text-xs uppercase tracking-[0.3em] text-stone-500 font-serif">Philosophy</span>
+            <h2 className="text-3xl md:text-5xl font-serif font-light leading-snug">
+              Design is the quiet language of space. It speaks of the people who inhabit it, the light that touches it, and the history it holds.
+            </h2>
+            <div className="w-12 h-px bg-stone-900 mx-auto my-12" />
+            <p className="max-w-2xl mx-auto font-sans font-light text-lg leading-relaxed text-stone-600">
+              At Studio Marni, we believe in the power of restraint. Our approach is defined by an unwavering commitment to authenticity, a reverence for natural materials, and a pursuit of timeless harmony.
+            </p>
           </div>
         </section>
 
-        {/* Services Showcase */}
         <section className="py-32 px-8 bg-stone-900 text-stone-100">
           <div className="max-w-7xl mx-auto space-y-20">
             <div className="max-w-xl">
@@ -60,7 +54,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Contact Section */}
         <section className="py-32 px-8 bg-stone-50">
           <div className="max-w-5xl mx-auto">
             <ContactForm />

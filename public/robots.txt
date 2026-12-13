@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin
+Crawl-delay: 1
+Sitemap: https://interior-studio-7ukx3gsvi-json9696s-projects.vercel.app/sitemap.xml
